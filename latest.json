@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.2.0/PortalMOLTools.exe",
-  "sha256": "077a05883b58fa826f5479e766090234bde64919ec1cf7c43797c68c92fb868e",
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.4.0/PortalMOLTools.exe",
+  "sha256": "4373aadafc9625e516a49cdef7698d8b43f3b2e41b80e667fa51d991e904abff",
   "date": "2026-12-01",
-  "notes": "Atualização automática; dados do servidor saíram do programa e ficam só no config.xml."
+  "notes": "Novas ferramentas: Analisar banco FDB e Acesso remoto (AnyDesk, TeamViewer e RustDesk guardados no PC para usar sem internet)."
 }

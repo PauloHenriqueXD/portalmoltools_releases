@@ -1,7 +1,7 @@
 {
-  "version": "0.5.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.5.0/PortalMOLTools.exe",
-  "sha256": "bb2893280c0e0e258b9ee51681d9f1409def029711692dfb3fb4ada2e355122b",
+  "version": "0.5.1",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.5.1/PortalMOLTools.exe",
+  "sha256": "89db5bc8355b8240f07e7ee7f303ec6325cd517a24a25911f08df3e59b5bbb57",
   "date": "2026-12-01",
-  "notes": "Nova ferramenta: Observações de clientes, compartilhadas com a equipe (cada um entra com usuário e senha próprios)."
+  "notes": "Corrige o layout da tela de entrada das Observações de clientes."
 }

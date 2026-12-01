@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.4.0/PortalMOLTools.exe",
-  "sha256": "4373aadafc9625e516a49cdef7698d8b43f3b2e41b80e667fa51d991e904abff",
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.5.0/PortalMOLTools.exe",
+  "sha256": "bb2893280c0e0e258b9ee51681d9f1409def029711692dfb3fb4ada2e355122b",
   "date": "2026-12-01",
-  "notes": "Novas ferramentas: Analisar banco FDB e Acesso remoto (AnyDesk, TeamViewer e RustDesk guardados no PC para usar sem internet)."
+  "notes": "Nova ferramenta: Observações de clientes, compartilhadas com a equipe (cada um entra com usuário e senha próprios)."
 }

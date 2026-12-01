@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.2.0/PortalMOLTools.exe",
+  "sha256": "077a05883b58fa826f5479e766090234bde64919ec1cf7c43797c68c92fb868e",
+  "date": "2026-12-01",
+  "notes": "Atualização automática; dados do servidor saíram do programa e ficam só no config.xml."
+}

@@ -1,7 +1,217 @@
 {
-  "version": "0.5.1",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.5.1/PortalMOLTools.exe",
-  "sha256": "89db5bc8355b8240f07e7ee7f303ec6325cd517a24a25911f08df3e59b5bbb57",
-  "date": "2026-12-01",
-  "notes": "Corrige o layout da tela de entrada das Observações de clientes."
+  "version": "0.6.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.6.0/app/PortalMOLTools.exe",
+  "sha256": "91be860df4f6b976af9ca4f02edebcb35e82c6c0b1ba77a59d05d398660f05f3",
+  "date": "2026-12-02",
+  "notes": "Programa em pastas (núcleo + ferramentas em modulos\\), atualização só do que mudou e novo Gerenciador FTP (FTP, FTPS e SFTP). Acesso remoto usa primeiro o programa instalado no PC.",
+  "formato": 2,
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.6.0/app/",
+  "nucleo": [
+    {
+      "caminho": "PortalMOLTools.Core.dll",
+      "hash": "9dae6896b527c9dfb4abe6f24be551151b54c36f1e27bf5199211ac339f7a6a2",
+      "tamanho": 243200
+    },
+    {
+      "caminho": "PortalMOLTools.exe",
+      "hash": "91be860df4f6b976af9ca4f02edebcb35e82c6c0b1ba77a59d05d398660f05f3",
+      "tamanho": 816640
+    },
+    {
+      "caminho": "PortalMOLTools.exe.config",
+      "hash": "d3ac458f80301bf7e6b9428a5a479317a613e0145a23d98315a3a3906ba9436a",
+      "tamanho": 169
+    }
+  ],
+  "modulos": [
+    {
+      "id": "acessoremoto",
+      "titulo": "Acesso remoto",
+      "resumo": "AnyDesk, TeamViewer e RustDesk: abre o que já estiver instalado no computador ou a cópia guardada do site da empresa.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/acessoremoto/modulo.json",
+          "hash": "9e728cbf4a0ed74b41954890d35fc417a6870949db2611b5053a3cd7af5760eb",
+          "tamanho": 208
+        },
+        {
+          "caminho": "modulos/acessoremoto/PortalMOLTools.AcessoRemoto.dll",
+          "hash": "8e85a2d5079681a36d8ee6c6108bbafdd942bce56d7f9848766c2b331c59fe50",
+          "tamanho": 58880
+        }
+      ]
+    },
+    {
+      "id": "analise-fdb",
+      "titulo": "Analisar banco FDB",
+      "resumo": "Mostra a versão de um banco Firebird (.fdb), quando foi usado pela última vez e outras informações. Só lê, nunca altera o banco.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/analise-fdb/FirebirdSql.Data.FirebirdClient.dll",
+          "hash": "f341b076e5263fe04876bacb189a6520a789a6485e5f1901a82058e965b92390",
+          "tamanho": 1376768
+        },
+        {
+          "caminho": "modulos/analise-fdb/modulo.json",
+          "hash": "fde4741139e206a06aeb8ea568e4b939f661dfec14f0faa6192a6e245ec3ddbe",
+          "tamanho": 227
+        },
+        {
+          "caminho": "modulos/analise-fdb/PortalMOLTools.Fdb.dll",
+          "hash": "727a3bf707a168f17e1e5c20c503bfe51ca48a3d0b4b58707ad18f52b61421e4",
+          "tamanho": 79872
+        },
+        {
+          "caminho": "modulos/analise-fdb/System.Runtime.CompilerServices.Unsafe.dll",
+          "hash": "2d6f419d641682d8efc4a40e850d2e85de519d6823b93daf2aeee63206d4e32d",
+          "tamanho": 19224
+        },
+        {
+          "caminho": "modulos/analise-fdb/System.Threading.Tasks.Extensions.dll",
+          "hash": "692c324c02a922f890aaf5948c54ec9758f5ab7019b8e8ab169c106ddd3231f4",
+          "tamanho": 27944
+        }
+      ]
+    },
+    {
+      "id": "anydesk",
+      "titulo": "Reinstalar AnyDesk",
+      "resumo": "Reinstala o AnyDesk do zero guardando os contatos/histórico do usuário e define a senha de acesso não supervisionado.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/anydesk/modulo.json",
+          "hash": "67532a42000cc872e3104b4e0dc02b2f4aba5450743d763988b2f9bb6dd6f1a5",
+          "tamanho": 209
+        },
+        {
+          "caminho": "modulos/anydesk/PortalMOLTools.AnyDesk.dll",
+          "hash": "acac09ef8af3c6fa8fb5590146400ef95aa98bc268e62dac7b7c0b4c84e8312a",
+          "tamanho": 31232
+        }
+      ]
+    },
+    {
+      "id": "ftp",
+      "titulo": "Gerenciador FTP",
+      "resumo": "Arquivos do computador e do servidor lado a lado: enviar, baixar, renomear e excluir por FTP, FTPS ou SFTP.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/ftp/BouncyCastle.Cryptography.dll",
+          "hash": "4f96977e9c67334742c683410b3a361258219f0d3084a5e0bc10fba96cf23a0d",
+          "tamanho": 4885392
+        },
+        {
+          "caminho": "modulos/ftp/FluentFTP.dll",
+          "hash": "c5519bc27104897afce0542f4b1c3d727d3a9043ff4578d33779c9d35fdb80d8",
+          "tamanho": 504832
+        },
+        {
+          "caminho": "modulos/ftp/Microsoft.Bcl.AsyncInterfaces.dll",
+          "hash": "80678203bd0203a6594f4e330b22543c0de5059382bb1c9334b7868b8f31b1bc",
+          "tamanho": 26904
+        },
+        {
+          "caminho": "modulos/ftp/Microsoft.Bcl.Cryptography.dll",
+          "hash": "a11f8b5fcd8664156594c216a6d60852e06a17f9627edb74e3c7e1f9f00c7327",
+          "tamanho": 314152
+        },
+        {
+          "caminho": "modulos/ftp/Microsoft.Extensions.DependencyInjection.Abstractions.dll",
+          "hash": "19edd4f5e69a4589dc314909b5854a22f89c4b9ab040591771397b2cb1a17ba6",
+          "tamanho": 63784
+        },
+        {
+          "caminho": "modulos/ftp/Microsoft.Extensions.Logging.Abstractions.dll",
+          "hash": "b4e0e778afdc76403792390b056f68de0ced742d16c5b0347d9cca6930f4761b",
+          "tamanho": 67856
+        },
+        {
+          "caminho": "modulos/ftp/modulo.json",
+          "hash": "45614a16dd4325f8f5d9260651083951b0da58fc83af41b8b05f0359db7dfa7c",
+          "tamanho": 190
+        },
+        {
+          "caminho": "modulos/ftp/PortalMOLTools.Ftp.dll",
+          "hash": "c8d3e231882ff5796d3f9e4e1adc7c8188b5206b70b09bc3459245260fc1b160",
+          "tamanho": 137728
+        },
+        {
+          "caminho": "modulos/ftp/Renci.SshNet.dll",
+          "hash": "13d4d463f37e2976c932a2c83e8d6a473e21ec6cfc6da07fdd3d088e8d8cc5ac",
+          "tamanho": 532992
+        },
+        {
+          "caminho": "modulos/ftp/System.Buffers.dll",
+          "hash": "2d78d770c9cb997199154ae8c018b9f1d1efbc86729f7264dde6dbad2a12cac3",
+          "tamanho": 23816
+        },
+        {
+          "caminho": "modulos/ftp/System.Formats.Asn1.dll",
+          "hash": "379526b7f6d3d84dd75e9838847991231e9cae8bc510ba1fea906de9e8f9674c",
+          "tamanho": 109352
+        },
+        {
+          "caminho": "modulos/ftp/System.Memory.dll",
+          "hash": "d5e8e4866f9cfa66f7765660f84b210198893e55335487afe5ebda342c0e913d",
+          "tamanho": 145200
+        },
+        {
+          "caminho": "modulos/ftp/System.Numerics.Vectors.dll",
+          "hash": "20c2fa81b8c70d651099d762954f285fd4f942e63b2d7217c145dab8d4b2f4c9",
+          "tamanho": 110344
+        },
+        {
+          "caminho": "modulos/ftp/System.Runtime.CompilerServices.Unsafe.dll",
+          "hash": "08cbd7278b66f1e68425a82d4b97181a4130d93e3dd91831407aba7212ccdacf",
+          "tamanho": 19256
+        },
+        {
+          "caminho": "modulos/ftp/System.Threading.Tasks.Extensions.dll",
+          "hash": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6",
+          "tamanho": 25984
+        }
+      ]
+    },
+    {
+      "id": "observacoes",
+      "titulo": "Observações de clientes",
+      "resumo": "Avisos e combinados de cada cliente, compartilhados entre a equipe (com login).",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/observacoes/modulo.json",
+          "hash": "a0a92e4e231522c57567c162a946de6cc2b0839ebd33f68bd824cd1576f39739",
+          "tamanho": 179
+        },
+        {
+          "caminho": "modulos/observacoes/PortalMOLTools.Observacoes.dll",
+          "hash": "4665a2c6f64b6ad6df16ddf05cf8d5871979fb1e181dec07828f6363613cb574",
+          "tamanho": 61952
+        }
+      ]
+    },
+    {
+      "id": "winadm",
+      "titulo": "Novo cliente WinAdm",
+      "resumo": "Cadastra um cliente no servidor: sistema, usuários, certificado A1 e backup no Cobian, com histórico para desfazer.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/winadm/modulo.json",
+          "hash": "01f01e9f9ae0652b0f41aca04c0c6d5310ab629b612ecf8f94ded12b2054cd2d",
+          "tamanho": 206
+        },
+        {
+          "caminho": "modulos/winadm/PortalMOLTools.WinAdm.dll",
+          "hash": "6cd13ae1285e26491095a2282eb11e2bdd79257ba928b0a956433c839037264f",
+          "tamanho": 177664
+        }
+      ]
+    }
+  ],
+  "removidos": []
 }

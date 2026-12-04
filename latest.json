@@ -1,11 +1,11 @@
 {
-  "version": "0.9.2",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.2/app/PortalMOLTools.exe",
-  "sha256": "f62575066f6d1b953e4c2434f0c79b3f5e5c2f6ea76771ae553e493dabb8bd76",
+  "version": "0.10.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.10.0/app/PortalMOLTools.exe",
+  "sha256": "87f885d9817eb2a34da43468e54250dfeed3dcea8a53bbcec2694c1fb22ececa",
   "date": "2026-12-04",
-  "notes": "O programa passa a ficar em C:\\PortalMOL\\Tools (a instalação antiga muda sozinha). Instalar sistema no cliente: desfazer instalação, backup pela cópia do banco (script automático), pasta do cliente criada no FTP, downloads na pasta Tools e correções (botões da pergunta, travamento ao extrair o BDE).",
+  "notes": "Ferramenta nova: Desinstalação total de programas (desinstalador oficial + sobras: pastas, registro, serviços, atalhos). Bancos .fdb nunca são apagados sem pergunta.",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.2/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.10.0/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
@@ -14,7 +14,7 @@
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "f62575066f6d1b953e4c2434f0c79b3f5e5c2f6ea76771ae553e493dabb8bd76",
+      "hash": "87f885d9817eb2a34da43468e54250dfeed3dcea8a53bbcec2694c1fb22ececa",
       "tamanho": 876032
     },
     {
@@ -90,6 +90,24 @@
           "caminho": "modulos/anydesk/modulo.json",
           "hash": "67532a42000cc872e3104b4e0dc02b2f4aba5450743d763988b2f9bb6dd6f1a5",
           "tamanho": 209
+        }
+      ]
+    },
+    {
+      "id": "desinstalador",
+      "titulo": "Desinstalação total de programas",
+      "resumo": "Remove um programa por completo: desinstalador oficial e as sobras (pastas, registro, serviços, atalhos), sem apagar bancos .fdb sem perguntar.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/desinstalador/PortalMOLTools.Desinstalador.dll",
+          "hash": "6ec1c70318779568fbc949f350f6f1b91acd1251e1714b399ed6915031c7d2da",
+          "tamanho": 91648
+        },
+        {
+          "caminho": "modulos/desinstalador/modulo.json",
+          "hash": "e7d9cdd693b05557f129363d4382b7793b1553e78ed90f445c3d615bfa5fa54f",
+          "tamanho": 256
         }
       ]
     },

@@ -1,0 +1,6 @@
+{
+  "id": "desinstalador",
+  "titulo": "Desinstalação total de programas",
+  "resumo": "Remove um programa por completo: desinstalador oficial e as sobras (pastas, registro, serviços, atalhos), sem apagar bancos .fdb sem perguntar.",
+  "padrao": true
+}

@@ -1,0 +1,6 @@
+{
+  "id": "acessoremoto",
+  "titulo": "Acesso remoto",
+  "resumo": "AnyDesk, TeamViewer e RustDesk: abre o que já estiver instalado no computador ou a cópia guardada do site da empresa.",
+  "padrao": true
+}

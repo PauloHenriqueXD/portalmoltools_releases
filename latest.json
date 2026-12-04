@@ -1,11 +1,11 @@
 {
-  "version": "0.9.1",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.1/app/PortalMOLTools.exe",
-  "sha256": "3c617cda1e1478e2732d505f8f3b0dc7b821bbc24212abe0ab56fe7d31eb569c",
+  "version": "0.9.2",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.2/app/PortalMOLTools.exe",
+  "sha256": "f62575066f6d1b953e4c2434f0c79b3f5e5c2f6ea76771ae553e493dabb8bd76",
   "date": "2026-12-04",
-  "notes": "Instalar sistema no cliente: o BDE (e outros programas) pode ser cadastrado no painel como .zip da pasta do instalador; o Tools extrai e roda o .msi ou setup.exe de dentro.",
+  "notes": "O programa passa a ficar em C:\\PortalMOL\\Tools (a instalação antiga muda sozinha). Instalar sistema no cliente: desfazer instalação, backup pela cópia do banco (script automático), pasta do cliente criada no FTP, downloads na pasta Tools e correções (botões da pergunta, travamento ao extrair o BDE).",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.1/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.2/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
@@ -14,8 +14,8 @@
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "3c617cda1e1478e2732d505f8f3b0dc7b821bbc24212abe0ab56fe7d31eb569c",
-      "tamanho": 865280
+      "hash": "f62575066f6d1b953e4c2434f0c79b3f5e5c2f6ea76771ae553e493dabb8bd76",
+      "tamanho": 876032
     },
     {
       "caminho": "PortalMOLTools.exe.config",
@@ -184,8 +184,8 @@
       "arquivos": [
         {
           "caminho": "modulos/instalador/PortalMOLTools.Instalador.dll",
-          "hash": "a7fb31ebf771689473ba82a3cf31fa23bdb48717dfbd9be9ff82637e8ffc3358",
-          "tamanho": 84480
+          "hash": "c9c4a9b4988eb7eb78290fbc5470a377f8fa528748de4b3f6b1513f6c38f63d8",
+          "tamanho": 120320
         },
         {
           "caminho": "modulos/instalador/modulo.json",

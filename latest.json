@@ -1,21 +1,21 @@
 {
-  "version": "0.7.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.7.0/app/PortalMOLTools.exe",
-  "sha256": "bb73f026bfd053f0efe08ffa75d8b3ebc2490f8e97dcb586f62b3be2631f5562",
-  "date": "2026-12-02",
-  "notes": "Modo escuro: Configurações → Aparência (Claro, Escuro ou Igual ao Windows, que é o padrão).",
+  "version": "0.8.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.8.0/app/PortalMOLTools.exe",
+  "sha256": "b73ba3e4096524eaba4b5fa25af4f640be4e5c72497a10137465ac3fad6e32f5",
+  "date": "2026-12-04",
+  "notes": "Login obrigatório com o usuário do site: perfis Administrador, Funcionário e Cliente, ferramentas liberadas por perfil, Configurações → Minha conta.",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.7.0/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.8.0/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
-      "hash": "4a3be949532b55818f45c73c888613e8bfc022a9090e30c0d0f577e0accb4363",
-      "tamanho": 254464
+      "hash": "a5aeccf96940342b266fcca01e9002a0c0029ed2cb1dcfb0573ed5625f0c4111",
+      "tamanho": 256512
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "bb73f026bfd053f0efe08ffa75d8b3ebc2490f8e97dcb586f62b3be2631f5562",
-      "tamanho": 830464
+      "hash": "b73ba3e4096524eaba4b5fa25af4f640be4e5c72497a10137465ac3fad6e32f5",
+      "tamanho": 865280
     },
     {
       "caminho": "PortalMOLTools.exe.config",
@@ -31,14 +31,14 @@
       "padrao": true,
       "arquivos": [
         {
-          "caminho": "modulos/acessoremoto/PortalMOLTools.AcessoRemoto.dll",
-          "hash": "3c335f5ebea471f254c553a81f3da23cd14c95840743b6d0c6881dcdd147e5c9",
-          "tamanho": 58880
-        },
-        {
           "caminho": "modulos/acessoremoto/modulo.json",
           "hash": "9e728cbf4a0ed74b41954890d35fc417a6870949db2611b5053a3cd7af5760eb",
           "tamanho": 208
+        },
+        {
+          "caminho": "modulos/acessoremoto/PortalMOLTools.AcessoRemoto.dll",
+          "hash": "8f22880334b626a077088539158ac6a62e134a2baca09fc838ff2181c9841516",
+          "tamanho": 58880
         }
       ]
     },
@@ -54,8 +54,13 @@
           "tamanho": 1376768
         },
         {
+          "caminho": "modulos/analise-fdb/modulo.json",
+          "hash": "fde4741139e206a06aeb8ea568e4b939f661dfec14f0faa6192a6e245ec3ddbe",
+          "tamanho": 227
+        },
+        {
           "caminho": "modulos/analise-fdb/PortalMOLTools.Fdb.dll",
-          "hash": "1d5e3bf63fd67876b30202dbfffa0316713c0b44fe44d8e1ca4d5b202b5875d4",
+          "hash": "029cf5cd6526d02d35ce412e76cec063a08255ad1f6da298f3fb7c1fe5b43a27",
           "tamanho": 79872
         },
         {
@@ -67,11 +72,6 @@
           "caminho": "modulos/analise-fdb/System.Threading.Tasks.Extensions.dll",
           "hash": "692c324c02a922f890aaf5948c54ec9758f5ab7019b8e8ab169c106ddd3231f4",
           "tamanho": 27944
-        },
-        {
-          "caminho": "modulos/analise-fdb/modulo.json",
-          "hash": "fde4741139e206a06aeb8ea568e4b939f661dfec14f0faa6192a6e245ec3ddbe",
-          "tamanho": 227
         }
       ]
     },
@@ -82,14 +82,14 @@
       "padrao": true,
       "arquivos": [
         {
-          "caminho": "modulos/anydesk/PortalMOLTools.AnyDesk.dll",
-          "hash": "cc14b09545e0f1a8a2681e8ecf88afa7fd14fb7c3e4954519f945dd84bdedc09",
-          "tamanho": 31232
-        },
-        {
           "caminho": "modulos/anydesk/modulo.json",
           "hash": "67532a42000cc872e3104b4e0dc02b2f4aba5450743d763988b2f9bb6dd6f1a5",
           "tamanho": 209
+        },
+        {
+          "caminho": "modulos/anydesk/PortalMOLTools.AnyDesk.dll",
+          "hash": "422d4c0c7f0dd2655741eadcc36781e05054e80aa25a4809dfa93d0e093d6242",
+          "tamanho": 31232
         }
       ]
     },
@@ -130,8 +130,13 @@
           "tamanho": 67856
         },
         {
+          "caminho": "modulos/ftp/modulo.json",
+          "hash": "45614a16dd4325f8f5d9260651083951b0da58fc83af41b8b05f0359db7dfa7c",
+          "tamanho": 190
+        },
+        {
           "caminho": "modulos/ftp/PortalMOLTools.Ftp.dll",
-          "hash": "44fa2426221ce322e1332cbfcc7097ebf09fe149d34d947ace039b4b5e861000",
+          "hash": "241eff2ceac9732fecc2ecb408c4088efad2008333d08dbc07da171f3aa012df",
           "tamanho": 137728
         },
         {
@@ -168,11 +173,6 @@
           "caminho": "modulos/ftp/System.Threading.Tasks.Extensions.dll",
           "hash": "4f81ffd0dc7204db75afc35ea4291769b07c440592f28894260eea76626a23c6",
           "tamanho": 25984
-        },
-        {
-          "caminho": "modulos/ftp/modulo.json",
-          "hash": "45614a16dd4325f8f5d9260651083951b0da58fc83af41b8b05f0359db7dfa7c",
-          "tamanho": 190
         }
       ]
     },
@@ -183,14 +183,14 @@
       "padrao": true,
       "arquivos": [
         {
-          "caminho": "modulos/observacoes/PortalMOLTools.Observacoes.dll",
-          "hash": "57d0dc8211537a9563b5048cad12037a90326d0feddfe35eb448551c1a77dc18",
-          "tamanho": 61952
-        },
-        {
           "caminho": "modulos/observacoes/modulo.json",
           "hash": "a0a92e4e231522c57567c162a946de6cc2b0839ebd33f68bd824cd1576f39739",
           "tamanho": 179
+        },
+        {
+          "caminho": "modulos/observacoes/PortalMOLTools.Observacoes.dll",
+          "hash": "33373acdf0fa8214e1bf0dd42cfc9c3c085d698ef0c8efa21a180ab8d47c1d89",
+          "tamanho": 52736
         }
       ]
     },
@@ -201,14 +201,14 @@
       "padrao": true,
       "arquivos": [
         {
-          "caminho": "modulos/winadm/PortalMOLTools.WinAdm.dll",
-          "hash": "9165284f27c4f23bb907f98829e5597b945883bdd862c53b9cff5cc1f1dd551a",
-          "tamanho": 177664
-        },
-        {
           "caminho": "modulos/winadm/modulo.json",
           "hash": "01f01e9f9ae0652b0f41aca04c0c6d5310ab629b612ecf8f94ded12b2054cd2d",
           "tamanho": 206
+        },
+        {
+          "caminho": "modulos/winadm/PortalMOLTools.WinAdm.dll",
+          "hash": "2cf01cac310c8832a359e97dbf4e0ce5ad291019c1eec659d6b4400e0d01d581",
+          "tamanho": 177664
         }
       ]
     }

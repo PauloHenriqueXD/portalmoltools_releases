@@ -1,0 +1,6 @@
+{
+  "id": "analise-fdb",
+  "titulo": "Analisar banco FDB",
+  "resumo": "Mostra a versão de um banco Firebird (.fdb), quando foi usado pela última vez e outras informações. Só lê, nunca altera o banco.",
+  "padrao": true
+}

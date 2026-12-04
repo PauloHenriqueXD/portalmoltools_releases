@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.0/app/PortalMOLTools.exe",
-  "sha256": "292ce6e3410ca6d559b66a1eec94a25666fb69f32c54099c10f96e6624668813",
+  "version": "0.9.1",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.1/app/PortalMOLTools.exe",
+  "sha256": "3c617cda1e1478e2732d505f8f3b0dc7b821bbc24212abe0ab56fe7d31eb569c",
   "date": "2026-12-04",
-  "notes": "Nova ferramenta \"Instalar sistema no cliente\": monta servidor (Firebird, BDE, pasta do sistema, banco, Cobian, compartilhamento e atalho) ou estação (BDE e atalho) com os arquivos do painel do site.",
+  "notes": "Instalar sistema no cliente: o BDE (e outros programas) pode ser cadastrado no painel como .zip da pasta do instalador; o Tools extrai e roda o .msi ou setup.exe de dentro.",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.0/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.9.1/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
@@ -14,7 +14,7 @@
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "292ce6e3410ca6d559b66a1eec94a25666fb69f32c54099c10f96e6624668813",
+      "hash": "3c617cda1e1478e2732d505f8f3b0dc7b821bbc24212abe0ab56fe7d31eb569c",
       "tamanho": 865280
     },
     {
@@ -184,8 +184,8 @@
       "arquivos": [
         {
           "caminho": "modulos/instalador/PortalMOLTools.Instalador.dll",
-          "hash": "4559d6789f32c54e8e453f69292bd8d9023bcb00635968c8964db89ca547419a",
-          "tamanho": 83456
+          "hash": "a7fb31ebf771689473ba82a3cf31fa23bdb48717dfbd9be9ff82637e8ffc3358",
+          "tamanho": 84480
         },
         {
           "caminho": "modulos/instalador/modulo.json",

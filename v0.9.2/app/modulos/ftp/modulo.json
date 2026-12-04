@@ -1,0 +1,6 @@
+{
+  "id": "ftp",
+  "titulo": "Gerenciador FTP",
+  "resumo": "Arquivos do computador e do servidor lado a lado: enviar, baixar, renomear e excluir por FTP, FTPS ou SFTP.",
+  "padrao": true
+}

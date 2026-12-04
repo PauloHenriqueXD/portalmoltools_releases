@@ -1,0 +1,6 @@
+{
+  "id": "anydesk",
+  "titulo": "Reinstalar AnyDesk",
+  "resumo": "Reinstala o AnyDesk do zero guardando os contatos/histórico do usuário e define a senha de acesso não supervisionado.",
+  "padrao": true
+}

@@ -1,0 +1,6 @@
+{
+  "id": "observacoes",
+  "titulo": "Observações de clientes",
+  "resumo": "Avisos e combinados de cada cliente, compartilhados entre a equipe (com login).",
+  "padrao": true
+}

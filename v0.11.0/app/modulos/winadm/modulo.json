@@ -1,0 +1,6 @@
+{
+  "id": "winadm",
+  "titulo": "Novo cliente WinAdm",
+  "resumo": "Cadastra um cliente no servidor: sistema, usuários, certificado A1 e backup no Cobian, com histórico para desfazer.",
+  "padrao": true
+}

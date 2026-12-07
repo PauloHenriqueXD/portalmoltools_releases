@@ -1,20 +1,20 @@
 {
-  "version": "0.10.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.10.0/app/PortalMOLTools.exe",
-  "sha256": "87f885d9817eb2a34da43468e54250dfeed3dcea8a53bbcec2694c1fb22ececa",
-  "date": "2026-12-04",
-  "notes": "Ferramenta nova: Desinstalação total de programas (desinstalador oficial + sobras: pastas, registro, serviços, atalhos). Bancos .fdb nunca são apagados sem pergunta.",
+  "version": "0.11.0",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.0/app/PortalMOLTools.exe",
+  "sha256": "65201ed9c2cfada06d7abcf28f2acbf7996d9637b37e521ac832ac47b326f2e1",
+  "date": "2026-12-07",
+  "notes": "Ferramenta nova: Status dos serviços (SEFAZ NF-e e NFC-e de todos os estados, Locaweb e links do Downdetector), com aviso na bandeja quando algo cai.",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.10.0/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.0/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
-      "hash": "a5aeccf96940342b266fcca01e9002a0c0029ed2cb1dcfb0573ed5625f0c4111",
+      "hash": "55f647290b8f793ea025acb7f436f166ccfbc53317dc71d90b3e176488c37c8d",
       "tamanho": 256512
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "87f885d9817eb2a34da43468e54250dfeed3dcea8a53bbcec2694c1fb22ececa",
+      "hash": "65201ed9c2cfada06d7abcf28f2acbf7996d9637b37e521ac832ac47b326f2e1",
       "tamanho": 876032
     },
     {
@@ -32,7 +32,7 @@
       "arquivos": [
         {
           "caminho": "modulos/acessoremoto/PortalMOLTools.AcessoRemoto.dll",
-          "hash": "8f22880334b626a077088539158ac6a62e134a2baca09fc838ff2181c9841516",
+          "hash": "963e804e0af5144d55bcc3298206a0447a85c427e8f6ff75dea8a9beb0f8a5db",
           "tamanho": 58880
         },
         {
@@ -55,7 +55,7 @@
         },
         {
           "caminho": "modulos/analise-fdb/PortalMOLTools.Fdb.dll",
-          "hash": "029cf5cd6526d02d35ce412e76cec063a08255ad1f6da298f3fb7c1fe5b43a27",
+          "hash": "4ced45bfaf5bc9c211aedceee24f6ac96ea63d462116772356b312ce0ad2a685",
           "tamanho": 79872
         },
         {
@@ -83,7 +83,7 @@
       "arquivos": [
         {
           "caminho": "modulos/anydesk/PortalMOLTools.AnyDesk.dll",
-          "hash": "422d4c0c7f0dd2655741eadcc36781e05054e80aa25a4809dfa93d0e093d6242",
+          "hash": "81bcc6d9267550ecf7f89a70c7dbc8fae908515ca5d8e5768905cca2170eb555",
           "tamanho": 31232
         },
         {
@@ -101,7 +101,7 @@
       "arquivos": [
         {
           "caminho": "modulos/desinstalador/PortalMOLTools.Desinstalador.dll",
-          "hash": "6ec1c70318779568fbc949f350f6f1b91acd1251e1714b399ed6915031c7d2da",
+          "hash": "a8ae41bd1e1747ff40ed2def61d010330fa5897651404c878976f354eac4bbaa",
           "tamanho": 91648
         },
         {
@@ -149,7 +149,7 @@
         },
         {
           "caminho": "modulos/ftp/PortalMOLTools.Ftp.dll",
-          "hash": "241eff2ceac9732fecc2ecb408c4088efad2008333d08dbc07da171f3aa012df",
+          "hash": "ba5833c88eafe209cabd8891b1f498ea3d9cefabf975c451c9f14b0eca1e922a",
           "tamanho": 137728
         },
         {
@@ -202,7 +202,7 @@
       "arquivos": [
         {
           "caminho": "modulos/instalador/PortalMOLTools.Instalador.dll",
-          "hash": "c9c4a9b4988eb7eb78290fbc5470a377f8fa528748de4b3f6b1513f6c38f63d8",
+          "hash": "779cf0571fa9c136dce99e49280d7011361a7a7a83ac05e49a7078d74383105a",
           "tamanho": 120320
         },
         {
@@ -220,13 +220,31 @@
       "arquivos": [
         {
           "caminho": "modulos/observacoes/PortalMOLTools.Observacoes.dll",
-          "hash": "33373acdf0fa8214e1bf0dd42cfc9c3c085d698ef0c8efa21a180ab8d47c1d89",
+          "hash": "157b3f0c5f047cb72194688af399805a5fe7143eb552ad740e6a290b1d50447c",
           "tamanho": 52736
         },
         {
           "caminho": "modulos/observacoes/modulo.json",
           "hash": "a0a92e4e231522c57567c162a946de6cc2b0839ebd33f68bd824cd1576f39739",
           "tamanho": 179
+        }
+      ]
+    },
+    {
+      "id": "status-servicos",
+      "titulo": "Status dos serviços",
+      "resumo": "Situação da SEFAZ (NF-e e NFC-e de todos os estados) e da Locaweb, com aviso na bandeja quando algo cai. Links do Downdetector.",
+      "padrao": true,
+      "arquivos": [
+        {
+          "caminho": "modulos/status-servicos/PortalMOLTools.StatusServicos.dll",
+          "hash": "92a3dd264a5dc95aa4c6a63844814d8218e9587c1314155d2b5ad595ef0e28f9",
+          "tamanho": 54784
+        },
+        {
+          "caminho": "modulos/status-servicos/modulo.json",
+          "hash": "7d441065e1752d655df5c31c068fb5570b080873bd5a6b65d2568981648473d5",
+          "tamanho": 229
         }
       ]
     },
@@ -238,7 +256,7 @@
       "arquivos": [
         {
           "caminho": "modulos/winadm/PortalMOLTools.WinAdm.dll",
-          "hash": "2cf01cac310c8832a359e97dbf4e0ce5ad291019c1eec659d6b4400e0d01d581",
+          "hash": "47ab87933dd6df5b8aea67171f6f80d56bdc8e70cbbfa9b3cd0cf9a31364c7a0",
           "tamanho": 177664
         },
         {

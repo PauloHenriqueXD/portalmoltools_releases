@@ -1,0 +1,6 @@
+{
+  "id": "status-servicos",
+  "titulo": "Status dos serviços",
+  "resumo": "Situação da SEFAZ (NF-e e NFC-e de todos os estados) e da Locaweb, com aviso na bandeja quando algo cai. Links do Downdetector.",
+  "padrao": true
+}

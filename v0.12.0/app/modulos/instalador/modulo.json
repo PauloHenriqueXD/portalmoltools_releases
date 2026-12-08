@@ -1,0 +1,6 @@
+{
+  "id": "instalador",
+  "titulo": "Instalar sistema no cliente",
+  "resumo": "Monta um servidor ou uma estação: Firebird, BDE, pasta do WinAdm/WinEscola, banco, Cobian e atalho, baixados do site.",
+  "padrao": true
+}

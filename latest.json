@@ -1,11 +1,11 @@
 {
-  "version": "0.11.0",
-  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.0/app/PortalMOLTools.exe",
-  "sha256": "65201ed9c2cfada06d7abcf28f2acbf7996d9637b37e521ac832ac47b326f2e1",
-  "date": "2026-12-07",
-  "notes": "Ferramenta nova: Status dos serviços (SEFAZ NF-e e NFC-e de todos os estados, Locaweb e links do Downdetector), com aviso na bandeja quando algo cai.",
+  "version": "0.11.1",
+  "url": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.1/app/PortalMOLTools.exe",
+  "sha256": "54ebe838df8f2327f6eb1eca91728f6a02c30f93742f918c9b1fc4892b6f5f4b",
+  "date": "2026-12-08",
+  "notes": "Analisar banco FDB mais rápido: análise rápida por padrão (segundos, mesmo em banco grande) e botão Análise completa.",
   "formato": 2,
-  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.0/app/",
+  "base": "https://raw.githubusercontent.com/PauloHenriqueXD/portalmoltools_releases/main/v0.11.1/app/",
   "nucleo": [
     {
       "caminho": "PortalMOLTools.Core.dll",
@@ -14,7 +14,7 @@
     },
     {
       "caminho": "PortalMOLTools.exe",
-      "hash": "65201ed9c2cfada06d7abcf28f2acbf7996d9637b37e521ac832ac47b326f2e1",
+      "hash": "54ebe838df8f2327f6eb1eca91728f6a02c30f93742f918c9b1fc4892b6f5f4b",
       "tamanho": 876032
     },
     {
@@ -55,8 +55,8 @@
         },
         {
           "caminho": "modulos/analise-fdb/PortalMOLTools.Fdb.dll",
-          "hash": "4ced45bfaf5bc9c211aedceee24f6ac96ea63d462116772356b312ce0ad2a685",
-          "tamanho": 79872
+          "hash": "fe7d736dc799d811bfaf03291a46630029b5b0d6c1cba0f592ce070105ef0a09",
+          "tamanho": 91648
         },
         {
           "caminho": "modulos/analise-fdb/System.Runtime.CompilerServices.Unsafe.dll",
